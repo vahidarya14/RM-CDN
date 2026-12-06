@@ -27,20 +27,17 @@ function showFile2(path, title, extension, index) {
 
     let fullPath = path + '/' + title;
 
-    $("#showDetailModal").html(`<div class="mb-2 pb-1 px-2 text-left border-bottom">
+    $("#showDetailModal").html(`<div class="mb-2 pb-1 px-2 text-left border-bottom" style="background: #f0e7dc;margin: -3px;">
         <div class="btn-group btn-group-sm" role="group" >
-          <button type="button" onclick="prevFile('${fullPath}')" title="prev" class="btn btn-outline-primary"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAyklEQVR4nNXVIU4DQBAF0JcGUVksAoegAgmGI1TVkyDqwFWXO4DjDGDoDeAKvQACRWhS0dRAaNNkNmlQiJkE/gHeT3Z3dvjj6eGyCu/iGWuMs/EOHgN/w2F2wV3gHzjOxm8CX+E8Gx8F/oVhNj7AZxRcZeNnWAY+ycb7mAd+n40f4DXwJ+xl4vuYBf4Sg+VfFfw8omn2EbUc4b3qkltOd57pdpJLMtgZtOuqkgt8V30VLZPKz67lNkoWOFGQDh4qF47qldlSuvR/lQ2TBTV9NsnUKAAAAABJRU5ErkJggg==" alt="back" height="16"></button>
-          <button type="button" onclick="nextFile('${fullPath}')" title="next" class="btn btn-outline-primary"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAwUlEQVR4nNXVoW2CYRAG4CdQgSwWUYegorKYjoBiAhJAIbEt3QEFM4ApG8AKLEACikCCaGogbc0JBvgvhBvgfZIv993LjaeDx6zwIf6wRCUDqGETyAIPGUgd+0CmkuYV34F8ZCEtnAMZZCG9AC5oZyGjQH7wloWMAznhJQMoYRbIDk8ZSAWrQNao3hVQxjzCtxlPNI7wAxpFh39mrmk/86O14lT8olt0ePPq2L0XHf6MY4RPMgvnK9bzvipTdukXMv9b7TV7hOCjPwAAAABJRU5ErkJggg==" alt="forward" height="16"></button>
+          <button type="button" onclick="prevFile('${fullPath}')" title="prev" class="btn btn-outline-primary bg-white"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAyklEQVR4nNXVIU4DQBAF0JcGUVksAoegAgmGI1TVkyDqwFWXO4DjDGDoDeAKvQACRWhS0dRAaNNkNmlQiJkE/gHeT3Z3dvjj6eGyCu/iGWuMs/EOHgN/w2F2wV3gHzjOxm8CX+E8Gx8F/oVhNj7AZxRcZeNnWAY+ycb7mAd+n40f4DXwJ+xl4vuYBf4Sg+VfFfw8omn2EbUc4b3qkltOd57pdpJLMtgZtOuqkgt8V30VLZPKz67lNkoWOFGQDh4qF47qldlSuvR/lQ2TBTV9NsnUKAAAAABJRU5ErkJggg==" alt="back" height="16"></button>
+          <button type="button" onclick="nextFile('${fullPath}')" title="next" class="btn btn-outline-primary bg-white"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAwUlEQVR4nNXVoW2CYRAG4CdQgSwWUYegorKYjoBiAhJAIbEt3QEFM4ApG8AKLEACikCCaGogbc0JBvgvhBvgfZIv993LjaeDx6zwIf6wRCUDqGETyAIPGUgd+0CmkuYV34F8ZCEtnAMZZCG9AC5oZyGjQH7wloWMAznhJQMoYRbIDk8ZSAWrQNao3hVQxjzCtxlPNI7wAxpFh39mrmk/86O14lT8olt0ePPq2L0XHf6MY4RPMgvnK9bzvipTdukXMv9b7TV7hOCjPwAAAABJRU5ErkJggg==" alt="forward" height="16"></button>
         </div>
 
          <div class="btn-group btn-group-sm ms-5" role="group" >  </div>
-          <button type="button" onclick="showRenameFileModal('${fullPath}','${title}',${index})" title="rename" class="btn btn-sm btn-outline-primary">${icon_rename}</button>
-          <button type="button" onclick="removeFile('${fullPath}',${index})" title="remove" class="btn btn-sm btn-outline-danger">${icon_remove}</button>
+          <button type="button" onclick="showRenameFileModal('${fullPath}','${title}',${index})" title="rename" class="btn btn-sm btn-outline-primary float-right  bg-white">${icon_rename}</button>
+          <button type="button" onclick="removeFile('${fullPath}',${index})" title="remove" class="btn btn-sm btn-outline-danger float-right  bg-white">${icon_remove}</button>
       
-
-
-
-        <button onclick="pushSelectedfilesToParent('${fullPath}')" title="push up" class="btn btn-outline-primary btn-sm float-right" style="float:right" ><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAlElEQVR4nN3SMQ4BURCA4W9bjZLoRbelO0jECWzNATQSl+EEWkdAKxHiAg6gRTaZQqHY3afyJ5OZN8n8eS9v+DFdbCM3Gj7jGbmWpIMTVnhhgQt6VQU7LKN+oBXnsl+J9kd9Q/9LvzIbzCQwwR5ZU0GGI6Ypt8hxxzBFMgpJkfKcHIeIOQbxxbXIMMYa19iTctn+hTfMuxhJ1kicJwAAAABJRU5ErkJggg==" alt="up3" height="16"></button>
+        <button onclick="pushSelectedfilesToParent('${fullPath}')" title="push up" class="btn btn-outline-primary btn-sm float-right bg-white" style="float:right" ><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAlElEQVR4nN3SMQ4BURCA4W9bjZLoRbelO0jECWzNATQSl+EEWkdAKxHiAg6gRTaZQqHY3afyJ5OZN8n8eS9v+DFdbCM3Gj7jGbmWpIMTVnhhgQt6VQU7LKN+oBXnsl+J9kd9Q/9LvzIbzCQwwR5ZU0GGI6Ypt8hxxzBFMgpJkfKcHIeIOQbxxbXIMMYa19iTctn+hTfMuxhJ1kicJwAAAABJRU5ErkJggg==" alt="up3" height="16"></button>
     </div>`);
 
     if (extension == icon_audio) {
@@ -208,10 +205,10 @@ function loadSub(i0, d, onAfterLoad) {
         for (let i = 0; i < data.dirs.length; i++) {
             let j = i;
             html += `<div class="">
-                            <div class=""  style="display:inline-flex;white-space: nowrap;">
+                            <div class="lesson"  style="display:inline-flex;white-space: nowrap;position: relative;">
                                 <div class="dropdown">
                                     <button class="btn btn-link btn-sm" type="button"  data-bs-toggle="dropdown" >
-                                        ⋮
+                                        📁
                                     </button>
                                     <ul class="dropdown-menu" >
                                         <li><a class="dropdown-item" onclick="showUploadModal('${data.dirs[j].path}','${data.dirs[j].text}','${i0}_${j}')" href="#">📤Upload File</a></li>
@@ -222,7 +219,7 @@ function loadSub(i0, d, onAfterLoad) {
                                 </div>
                                 <label class="px-2 ps-0 folder d_${i0}_${j}" onclick="loadSub('${i0}_${j}','${data.dirs[j].path}')" title="${data.dirs[j].text}">${data.dirs[j].text}</label>
                             </div>
-                            <div id="dir_${i0}_${j}" class="ml-3 ms-3" style="" > </div>
+                            <div id="dir_${i0}_${j}" class="ml-3 ms-3 mod__lessons" style="position: relative;" > </div>
                         </div>`;
         }
         if (d == '' || d == '/')
