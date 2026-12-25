@@ -10,7 +10,7 @@
 .lesson::before {
     content: "";
     inset-inline-start: 0;
-    border-top: 1px solid #cfcbc0;
+    border-top: 2px solid #cfcbc0;
     width: 9px;
     position: absolute;
     top: 50%;
@@ -18,7 +18,7 @@
 .mod__lessons::before {
     content: "";
     inset-inline-start: 0;
-    border-inline-start: 1px solid #cfcbc0;
+    border-inline-start: 2px solid #cfcbc0;
     position: absolute;
     top: -2px;
     bottom: 15px;
